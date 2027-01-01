@@ -58,7 +58,7 @@
     <jsonldjava.version>0.13.6</jsonldjava.version>
     <rdf4j.version>5.2.2</rdf4j.version>
     <kotlin.version>2.4.21</kotlin.version>
-    <eclipse.collections.version>12.0.0</eclipse.collections.version>
+    <eclipse.collections.version>13.0.0</eclipse.collections.version>
     <jena.version>3.5.0</jena.version>
         <!--  NOTE: dexx and xerces versions should match
         the versions marked as <optional> in jena-osgi pom
